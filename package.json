@@ -1,0 +1,26 @@
+{
+  "name": "roamlet",
+  "version": "0.5.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Offline-first group travel Telegram Mini App and dual-mode PWA with local Telegram Host Emulator",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n api,miniapp,emulator -c cyan,magenta,yellow \"npm run dev --workspace=@roamlet/api\" \"npm run dev --workspace=@roamlet/miniapp\" \"npm run dev --workspace=@roamlet/tg-emulator\"",
+    "build": "npm run build --workspace=@roamlet/core && npm run build --workspace=@roamlet/api && npm run build --workspace=@roamlet/miniapp && npm run build --workspace=@roamlet/tg-emulator",
+    "test": "npm run test --workspace=@roamlet/core && npm run test --workspace=@roamlet/api && npm run test --workspace=@roamlet/miniapp",
+    "typecheck": "npm run typecheck --workspace=@roamlet/core && npm run typecheck --workspace=@roamlet/api && npm run typecheck --workspace=@roamlet/miniapp && npm run typecheck --workspace=@roamlet/tg-emulator",
+    "seed": "npm run seed --workspace=@roamlet/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.5"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

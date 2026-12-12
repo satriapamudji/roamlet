@@ -1,0 +1,16 @@
+{
+  "name": "Roamlet — Group Travel OS",
+  "short_name": "Roamlet",
+  "description": "Offline-first group travel Telegram Mini App and standalone PWA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e1621",
+  "theme_color": "#17212b",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
